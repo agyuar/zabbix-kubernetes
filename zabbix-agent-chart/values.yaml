@@ -56,7 +56,9 @@ service:
   # NodePort fijo (null = asignado por k8s); solo con type: NodePort
   nodePort: null
   # annotations
-  # externalTrafficPolicy
+  # Preservecer la IP de origen real (evita SNAT a la IP del nodo).
+  # Validos: "Local" | "Cluster" (default de k8s). Recomendado "Local" con NodePort.
+  # externalTrafficPolicy: Local
 
 
 ## Configure resource requests and limits
