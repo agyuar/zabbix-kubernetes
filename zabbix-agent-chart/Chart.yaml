@@ -11,7 +11,7 @@ keywords:
 - application
 home: https://www.zabbix.com/
 sources:
-- https://github.com/elmanytas/zabbix-kubernetes
+- https://github.com/agyuar/zabbix-kubernetes
 maintainers:
 - name: elmanytas
   email: elmanytas@gmail.com

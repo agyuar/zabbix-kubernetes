@@ -23,9 +23,9 @@ This chart bootstraps a [Zabbix](https://www.zabbix.com/documentation/4.4/manual
 
 It also uses the [Bitnami MariaDB chart](https://github.com/kubernetes/charts/tree/master/stable/mariadb) which is required for bootstrapping a MariaDB deployment for the database requirements of the Zabbix application.
 
-Source code:  https://github.com/elmanytas/zabbix-kubernetes/zabbix-server-mysql-chart
+Source code:  https://github.com/agyuar/zabbix-kubernetes/zabbix-server-mysql-chart
 
-Report bugs here: https://github.com/elmanytas/zabbix-kubernetes/issues
+Report bugs here: https://github.com/agyuar/zabbix-kubernetes/issues
 
 ## Prerequisites
 

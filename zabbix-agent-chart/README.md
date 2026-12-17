@@ -15,9 +15,9 @@ $ helm upgrade --install fermosit/zabbix-agent
 
 This chart bootstraps a [Zabbix agent](https://www.zabbix.com/documentation/5.4/manual/installation/containers) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
 
-Source code:  https://github.com/elmanytas/zabbix-kubernetes/zabbix-agent
+Source code:  https://github.com/agyuar/zabbix-kubernetes/zabbix-agent
 
-Report bugs here: https://github.com/elmanytas/zabbix-kubernetes/issues
+Report bugs here: https://github.com/agyuar/zabbix-kubernetes/issues
 
 ## Prerequisites
 
