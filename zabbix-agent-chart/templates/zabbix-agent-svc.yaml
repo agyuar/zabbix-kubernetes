@@ -17,9 +17,9 @@ spec:
   externalTrafficPolicy: {{ .Values.service.externalTrafficPolicy | quote }}
   {{- end }}
   ports:
-    - name:
+    - name: agent
       port: {{ .Values.service.port }}
-      targetPort: trapper
-      nodePort: null
+      targetPort: 10050
+      nodePort: {{ .Values.service.nodePort }}
   selector:
     app: "{{ template "fullname" . }}"
